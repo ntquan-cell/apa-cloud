@@ -821,7 +821,7 @@ export default function HoSoPage() {
         .eyebrow { display:flex;align-items:center;gap:9px; }
         .pulse-dot { width:7px;height:7px;background:#57e2b2;border-radius:50%;box-shadow:0 0 0 5px #57e2b222; }
         .docs-hero h1 { font-size:clamp(36px,5vw,57px);line-height:1.12;letter-spacing:-1.7px;margin:22px 0 18px;font-weight:800; }
-        .docs-hero h1 span { color:#83c5ff; }
+        .docs-hero h1 span { color:#ffffff; }
         .docs-hero p { max-width:520px;color:#d3e4f7;font-size:15px;line-height:1.8;margin:0; }
         .hero-actions { display:flex;align-items:center;gap:22px;margin-top:30px;flex-wrap:wrap; }
         .primary-btn,.secondary-btn { border:0;border-radius:10px;padding:13px 19px;font-weight:750;font-size:13px;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s; }
