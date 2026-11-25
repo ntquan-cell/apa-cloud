@@ -48,7 +48,7 @@ const templates: Template[] = [
     code: "Mẫu hộ tịch", legal: "Thông tư 04/2020/TT-BTP và văn bản sửa đổi, bổ sung",
     source: "https://vbpl.moj.gov.vn/botuphap/Pages/vbpq-toanvan.aspx?ItemID=142805",
     description: "Dành cho người thực hiện thủ tục đăng ký khai sinh.",
-    recipient: "ỦY BAN NHÂN DÂN CÓ THẨM QUYỀN",
+    recipient: "ỦY BAN NHÂN DÂN ",
     subject: "ĐĂNG KÝ KHAI SINH",
     opening: "Tôi đề nghị cơ quan có thẩm quyền xem xét, giải quyết việc đăng ký khai sinh với thông tin sau:",
     request: "Kính đề nghị cơ quan có thẩm quyền tiếp nhận, kiểm tra và giải quyết thủ tục đăng ký khai sinh theo quy định pháp luật.",
